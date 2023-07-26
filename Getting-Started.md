@@ -30,7 +30,7 @@ or
 
 Verify the plugin is installed correctly:
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/3b9cc5d9-deab-442e-a5f7-e918bec38171)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/61b45a61-dbcf-49e8-8aa8-b20f3138386a)
 
 ## Start application
 
@@ -56,23 +56,23 @@ Verify the plugin is installed correctly:
 
 * Go to [localhost](http://localhost) and Deploy created form and/or diagram
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/94f7b877-4605-4d57-9582-4d6e208d7546)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/ec874dde-a422-4527-a3b9-64b095bb7068)
 
-* Should be 
+* The process and forms should be deployed:
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/39acaf65-0d89-4dc7-9435-bdf3f1fc5139)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/458963fe-890a-4ce2-a2e6-81155f544d9f)
 
 * Go to **Start Process** and choose your bpmn
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/f19e86b9-c3f7-414c-b612-b3a2194ba1a7)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/6a46995b-e9a0-41ae-bdbc-ba81ed5cee5d)
 
 * Fill out the form and submit it
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/f78030b4-26a5-4e7e-9914-9cf8e149df2d)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/7ce133ca-b205-4384-8127-04ab7d31b835)
 
 * Go to **Tasklist**, Review, Approve or Reject created task
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/757c8f82-9538-4e10-8fde-d2511c9f08b3)
+![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/68705d7f-7aa2-479f-84df-ea9ec13ba8a8)
 
 * Stop application
 
