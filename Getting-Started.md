@@ -28,9 +28,9 @@ or
 or
 `/Users/{USER_NAME}/Library/Application Support/camunda-modeler/resources/plugins`
 
-Verify the plugin is installed correctly:
+Verify the plugin is installed correctly and make sure that you select "Camunda Platform 7" for BPMN diagram:
 
-![image](https://github.com/softcannery/camunda-formio-accelerator/assets/140441971/61b45a61-dbcf-49e8-8aa8-b20f3138386a)
+<img width="780" alt="camunda" src="https://github.com/softcannery/camunda-formio-accelerator/assets/55990475/f852c42a-a111-495c-a2fe-e40ff27ddbaa">
 
 ## Start application
 
