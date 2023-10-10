@@ -1,5 +1,3 @@
-# Home
-
 ## Welcome to the camunda-formio-accelerator Wiki!
 
 - [Getting Started](https://github.com/softcannery/camunda-formio-accelerator/wiki/Getting-Started)
